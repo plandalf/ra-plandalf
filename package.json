@@ -1,0 +1,52 @@
+{
+  "name": "ra-plandalf",
+  "version": "1.0.0",
+  "author": "Plandalf",
+  "license": "MIT",
+  "type": "module",
+  "description": "React Admin inputs and fields for Buy buttons, inline Checkouts and Deadline timers",
+  "repository": "github:plandalf/ra-plandalf",
+  "keywords": [
+    "react-admin",
+    "checkout",
+    "plandalf"
+  ],
+  "files": [
+    "lib",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./public": {
+      "types": "./lib/public.d.ts",
+      "import": "./lib/public.js"
+    }
+  },
+  "peerDependencies": {
+    "react-admin": "^5.15.9",
+    "react": "^18 || ^19",
+    "react-dom": "^18 || ^19",
+    "@mui/material": "^7"
+  },
+  "peerDependenciesMeta": {
+    "react-admin": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "@mui/material": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "./check.sh"
+  }
+}
